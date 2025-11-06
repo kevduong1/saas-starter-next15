@@ -11,6 +11,11 @@ import {
   PieChart,
   Send,
   SquareTerminal,
+  Trophy,
+  TrendingUp,
+  Activity,
+  BarChart3,
+  Info,
 } from "lucide-react"
 
 import { NavMain } from "@/components/sidebar/nav-main"
@@ -29,94 +34,93 @@ import {
 
 const data = {
   user: {
-    name: "shadcn",
-    email: "m@example.com",
-    avatar: "/avatars/shadcn.jpg",
+    name: "Crypto Analyst",
+    email: "analyst@cryptotraders.com",
+    avatar: "/avatars/user.jpg",
   },
   navMain: [
-  
     {
-      title: "Documentation",
-      url: "#",
-      icon: BookOpen,
-      items: [
-        {
-          title: "Introduction",
-          url: "#",
-        },
-        {
-          title: "Tech Stack",
-          url: "#",
-        },
-        {
-          title: "Project Structure",
-          url: "#",
-        },
-        {
-          title: "Design Pattern",
-          url: "#",
-        }
-      ],
-    },
-    {
-      title: "Playground",
-      url: "#",
-      icon: SquareTerminal,
-      isActive: false,
-      items: [
-        {
-          title: "Charts & Graphs",
-          url: "/playground/charts",
-        },
-        {
-          title: "Data Fetching",
-          url: "/playground/data-fetching-example",
-        }
-      ],
-    },
-    {
-      title: "Grid Layouts",
-      url: "#",
+      title: "Dashboard",
+      url: "/",
       icon: LayoutDashboard,
+      isActive: true,
       items: [
         {
-          title: "layout-0",
-          url: "/grid-layouts/layout-0",
+          title: "Overview",
+          url: "/",
         },
         {
-          title: "layout-1",
-          url: "/grid-layouts/layout-1",
+          title: "Market Stats",
+          url: "/#stats",
+        }
+      ],
+    },
+    {
+      title: "Traders",
+      url: "/traders",
+      icon: Trophy,
+      items: [
+        {
+          title: "Leaderboard",
+          url: "/traders",
+        },
+        {
+          title: "Top Performers",
+          url: "/traders#top",
+        },
+        {
+          title: "Rising Stars",
+          url: "/traders#rising",
+        }
+      ],
+    },
+    {
+      title: "Analytics",
+      url: "#",
+      icon: BarChart3,
+      items: [
+        {
+          title: "Performance Trends",
+          url: "#",
+        },
+        {
+          title: "Strategy Analysis",
+          url: "#",
+        },
+        {
+          title: "Market Insights",
+          url: "#",
         }
       ],
     },
   ],
   navSecondary: [
     {
+      title: "Methodology",
+      url: "#",
+      icon: Info,
+    },
+    {
       title: "Support",
       url: "#",
       icon: LifeBuoy,
     },
-    {
-      title: "Feedback",
-      url: "#",
-      icon: Send,
-    },
   ],
   projects: [
     {
-      name: "Design Engineering",
+      name: "DeFi Traders",
       url: "#",
       icon: Frame,
     },
     {
-      name: "Sales & Marketing",
+      name: "NFT Traders",
       url: "#",
       icon: PieChart,
     },
     {
-      name: "Travel",
+      name: "Meme Coin Traders",
       url: "#",
-      icon: Map,
+      icon: TrendingUp,
     },
   ],
 }
@@ -128,13 +132,13 @@ export function AppSidebar({ ...props }: React.ComponentProps<typeof Sidebar>) {
         <SidebarMenu>
           <SidebarMenuItem>
             <SidebarMenuButton size="lg" asChild>
-              <a href="#">
+              <a href="/">
                 <div className="flex aspect-square size-8 items-center justify-center rounded-lg bg-sidebar-primary text-sidebar-primary-foreground">
-                  <Command className="size-4" />
+                  <Trophy className="size-4" />
                 </div>
                 <div className="grid flex-1 text-left text-sm leading-tight">
-                  <span className="truncate font-semibold">Acme Inc</span>
-                  <span className="truncate text-xs">Enterprise</span>
+                  <span className="truncate font-semibold">Crypto Traders</span>
+                  <span className="truncate text-xs">Rankings Platform</span>
                 </div>
               </a>
             </SidebarMenuButton>

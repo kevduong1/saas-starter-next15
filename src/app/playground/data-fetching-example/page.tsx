@@ -9,9 +9,7 @@ export default function DataFetchingExamplePage() {
   useEffect(() => {
     const fetchData = async () => {
       // const data = await fetchUserTableWithRelation();
-      const data = await countUserTable({
-        id: 1,
-      });
+      const data = await countUserTable();
       console.log(data);
     };
     fetchData();
